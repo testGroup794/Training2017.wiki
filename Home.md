@@ -1,8 +1,14 @@
 # Terminator
+### TODO LIST
+
+### Strategy
+
+### Trick
+
 ### Template TODO
-* [ ] 几何 - 吴星哲
-* [ ] 字符串（AC自动机，后缀自动机等）-吴星哲
-* [ ] FFT、NTT - @yinby
+* [ ] 几何 - __吴星哲__
+* [ ] 字符串（AC自动机，后缀自动机等）-__吴星哲__
+* [ ] FFT、NTT - __yby__
 
 ### Team Plan
 * yby
