@@ -1,5 +1,5 @@
 # Terminator
-## Team Plan
+### Team Plan
 * yby
     - 大多数简单以及中档题
     - DP、数据结构、数学、图论、网络流
@@ -14,7 +14,7 @@
     - dp
 * Tracing
 
-## Personal Plan
+### Personal Plan
 * yby
     - 线段树
         + 区间合并
