@@ -1,9 +1,5 @@
 # Terminator
-### TODO LIST
-
-### Strategy
-
-### Trick
+## TODO LIST
 
 ### Template TODO
 * [ ] 几何 - __吴星哲__
@@ -41,4 +37,10 @@
 * Tracing
 
 ### Contest
+* [ ] TODO
+
+### Strategy
+* [ ] TODO
+
+### Trick
 * [ ] TODO
