@@ -1,4 +1,9 @@
 # Terminator
+### Template TODO
+* [ ] 几何 - 吴星哲
+* [ ] 字符串（AC自动机，后缀自动机等）-吴星哲
+* [ ] FFT、NTT - @yinby
+
 ### Team Plan
 * yby
     - 大多数简单以及中档题
