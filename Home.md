@@ -23,8 +23,6 @@
     - 字符串
     - dp
 * Tracing
-    - hello 
-    - world
 
 ### Personal Plan
 * yby
