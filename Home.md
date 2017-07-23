@@ -40,7 +40,7 @@
 * Tracing
 
 ### Contest
-* [ ] TODO
+* [ ] [2017 Multi-University Training Contest - Team 1](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A1-01)
 
 ### Strategy
 * [ ] TODO
