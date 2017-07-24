@@ -8,6 +8,8 @@
 * [ ] 几何 - __吴星哲__
 * [ ] 字符串（AC自动机，后缀自动机等）-__吴星哲__
 * [ ] FFT、NTT - __yby__
+* [ ] EK费用流、zkw费用流、spfa费用流 - __yby__
+* [ ] dinic、isap - __yby__
 
 ### Team Plan
 * yby
