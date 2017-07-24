@@ -57,3 +57,5 @@
 ### Strategy
 * [ ] TODO
 
+## Tools
+* [赛题情况总结表模板](https://github.com/testGroup794/Training2017/blob/master/WikiTemplate.md)
