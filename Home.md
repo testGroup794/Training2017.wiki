@@ -4,6 +4,15 @@
 
 ## TODO LIST
 
+### Trick
+* [生单词](https://github.com/testGroup794/Training2017/wiki/%E7%94%9F%E5%8D%95%E8%AF%8D)
+* yby
+* Tracing
+    - 重载符号有两个const
+* wuxingzhe
+    - 同名变量嵌套。X既被声明为全局变量，又被声明为某个花括号中局部变量。
+        + 当把某个变量声明为全局变量时，想想是否有相同名变量。（尤其top，l，r等变量）
+
 ### Template TODO
 * [ ] 几何 - __吴星哲__
 * [ ] 字符串（AC自动机，后缀自动机等）-__吴星哲__
@@ -48,11 +57,3 @@
 ### Strategy
 * [ ] TODO
 
-### Trick
-* [生单词](https://github.com/testGroup794/Training2017/wiki/%E7%94%9F%E5%8D%95%E8%AF%8D)
-* yby
-* Tracing
-	- 重载符号有两个const
-* wuxingzhe
-        - 同名变量嵌套。X既被声明为全局变量，又被声明为某个花括号中局部变量。
-             + 当把某个变量声明为全局变量时，想想是否有相同名变量。（尤其top，l，r等变量）
