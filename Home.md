@@ -40,7 +40,7 @@
 * Tracing
 
 ### Contest
-* [ ] [7月24日练习赛](https://github.com/testGroup794/Training2017/wiki/7%E6%9C%8824%E6%97%A5%E7%BB%83%E4%B9%A0%E8%B5%9B)
+* [ ] [7月24日练习赛](https://github.com/testGroup794/Training2017/wiki/7%E6%9C%8824%E6%97%A5%E7%BB%83%E4%B9%A0%E8%B5%9B) 7/10
 * [ ] [2017 Multi-University Training Contest - Team 1](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A1-01)
 
 ### Strategy
