@@ -54,7 +54,7 @@
 * [ ] [2016福建省赛](https://github.com/testGroup794/Training2017/wiki/2016%E7%A6%8F%E5%BB%BA%E7%9C%81%E8%B5%9B) 7/10
 * [ ] [2017 Multi-University Training Contest - Team 1](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A1-01) 5/12
 * [ ] [2017 Multi-University Training Contest - Team 2](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A102) 5/11
-* [ ] [2013 Multi-University Training Contest 7](https://github.com/testGroup794/Training2017/wiki/%E5%91%A8%E5%85%AD%E7%BB%83%E4%B9%A0%E8%B5%9B0729) (2+1)/10
+* [ ] [2013 Multi-University Training Contest 7](https://github.com/testGroup794/Training2017/wiki/%E5%91%A8%E5%85%AD%E7%BB%83%E4%B9%A0%E8%B5%9B0729) (2+2)/10
 
 ### Strategy
 * [ ] TODO
