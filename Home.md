@@ -7,6 +7,7 @@
 ### Trick
 * [生单词](https://github.com/testGroup794/Training2017/wiki/%E7%94%9F%E5%8D%95%E8%AF%8D)
 * yby
+    - 炸 int 能想到了，还需要注意可能炸 long long 的情况
 * Tracing
     - 重载符号有两个const
 * wuxingzhe
@@ -58,9 +59,10 @@
 * [ ] [2017 Multi-University Training Contest - Team 3](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A103) 3/11
 * [ ] [2017 Multi-University Training Contest - Team 4](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A104) 3/13
 * [ ] [2013 ACM/ICPC Asia Regional Nanjing Online](https://github.com/testGroup794/Training2017/wiki/%E5%91%A8%E5%85%AD%E7%BB%83%E4%B9%A0%E8%B5%9B0805) 6/11
-* [ ] [2017 Multi-University Training Contest - Team 5](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A105) X/Y
-* [ ] [2017 Multi-University Training Contest - Team 6](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A105) X/Y
-* [ ] [2013 ACM/ICPC Asia Regional Changchun Online](https://github.com/testGroup794/Training2017/wiki/%E5%91%A8%E5%85%AD%E7%BB%83%E4%B9%A0%E8%B5%9B0812) X/Y
+* [ ] [2017 Multi-University Training Contest - Team 5](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A105) 3/11
+* [ ] [2017 Multi-University Training Contest - Team 6](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A106) 4/12
+* [ ] [2013 ACM/ICPC Asia Regional Changchun Online](https://github.com/testGroup794/Training2017/wiki/%E5%91%A8%E5%85%AD%E7%BB%83%E4%B9%A0%E8%B5%9B0812) 7/11
+* [ ] [2017 Multi-University Training Contest - Team 7](https://github.com/testGroup794/Training2017/wiki/%E5%A4%9A%E6%A0%A107) 3/13
 
 ### Strategy
 * [ ] TODO
